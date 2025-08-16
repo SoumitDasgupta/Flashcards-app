@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Flashcard Generator</title>
+</head>
+<body>
+    <h1>Upload PDF to Generate Flashcards</h1>
+    <form method="POST" enctype="multipart/form-data">
+        <input type="file" name="file" accept=".pdf" required>
+        <input type="submit" value="Generate">
+    </form>
+
+    {% if flashcards %}
+        <h2>Flashcards</h2>
+        <ul>
+        {% for card in flashcards %}
+            <li><b>{{ card.question }}</b><br>{{ card.answer }}</li>
+        {% endfor %}
+        </ul>
+    {% endif %}
+</body>
+</html>

@@ -1,0 +1,50 @@
+/* General page styling */
+body {
+    font-family: Arial, sans-serif;
+    margin: 30px;
+    background: #f5f5f5;
+    text-align: center;
+}
+
+/* Upload form styling */
+form {
+    margin: 20px;
+}
+
+button {
+    padding: 10px 20px;
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #45a049;
+}
+
+/* Flashcards container */
+.cards {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    margin-top: 20px;
+}
+
+/* Individual flashcard */
+.card {
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+    padding: 15px;
+    margin: 10px;
+    width: 250px;
+    text-align: left;
+    transition: transform 0.2s;
+}
+
+/* Hover effect */
+.card:hover {
+    transform: scale(1.05);
+}
